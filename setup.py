@@ -27,7 +27,7 @@ setup(name='mltools',
                         'Shapely >= 1.5.15',
                         'geoio >= 1.1.1',
                         'keras >= 1.0.2',
-                        'Pillow==2.6.0',
+                        'Pillow==9.0.1',
                         'bumpversion'
                         ]
       )
